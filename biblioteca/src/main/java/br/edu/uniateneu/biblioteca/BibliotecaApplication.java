@@ -1,13 +1,22 @@
+
 package br.edu.uniateneu.biblioteca;
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
+import br.edu.uniateneu.biblioteca.view.TelaLogin;
 
-@SpringBootApplication
-public class BibliotecaApplication {
+import javafx.application.Application;
+import javafx.stage.Stage;
 
-	public static void main(String[] args) {
-		SpringApplication.run(BibliotecaApplication.class, args);
-	}
+public class BibliotecaApplication extends Application {
 
+    @Override
+    public void start(Stage stage) {
+
+        TelaLogin tela = new TelaLogin();
+        tela.start(stage);
+
+    }
+
+    public static void main(String[] args) {
+        launch(args);
+    }
 }
